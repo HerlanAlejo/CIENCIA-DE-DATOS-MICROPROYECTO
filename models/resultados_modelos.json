@@ -1,0 +1,45 @@
+{
+  "features": [
+    "Year",
+    "Month",
+    "Quarter",
+    "DayOfWeek",
+    "WeekOfYear",
+    "ShipDays",
+    "IsQuarterEnd",
+    "Quantity",
+    "Discount",
+    "Category_enc",
+    "Sub-Category_enc",
+    "Region_enc",
+    "Segment_enc",
+    "Ship Mode_enc"
+  ],
+  "target": "Sales",
+  "random_forest": {
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_split": 5,
+      "n_estimators": 100
+    },
+    "mae": 206.49590224893217,
+    "rmse": 681.8821561261096,
+    "r2": 0.21285943146668562
+  },
+  "xgboost": {
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "n_estimators": 100
+    },
+    "mae": 200.34183743200953,
+    "rmse": 688.1736915343107,
+    "r2": 0.19826696982204162
+  },
+  "prophet": {
+    "mae": 15702.507506110553,
+    "rmse": 18887.41615630926,
+    "r2": 0.2979777721238426,
+    "mape": 19.75754431778415
+  }
+}
